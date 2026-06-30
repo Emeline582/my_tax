@@ -4,10 +4,10 @@
 function find_nhif_rate(b_salary,benefits){
     let g_salary = (b_salary+benefits);
       console.log(g_salary);
-      let above_100000 = 1700
+     
         
     if(g_salary>= 100000){
-        console.log( above_100000)
+        console.log( 1700)
     }else if(g_salary >= 90000){
        console.log( 1600) 
     }else if(g_salary >= 80000){
